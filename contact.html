@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | 株式会社シーアイエーオー</title>
+  <meta name="description" content="株式会社シーアイエーオーへのお問い合わせ。IT導入補助金、Web開発、コンサルティング、採用に関するご相談はこちらから。お電話でもお気軽にどうぞ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <div>
+          <div class="header__logo-text">株式会社シーアイエーオー</div>
+          <div class="header__logo-sub">CIAO Inc.</div>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">HOME</a>
+        <a href="about.html" class="nav__link">私たちについて</a>
+        <a href="subsidy.html" class="nav__link nav-item-primary">IT導入補助金</a>
+        <a href="recruit.html" class="nav__link">採用情報</a>
+        <a href="contact.html" class="nav__link">お問い合わせ</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="subsidy.html" class="mobile-nav__link mobile-nav__link--highlight">IT導入補助金</a>
+    <a href="index.html" class="mobile-nav__link">HOME</a>
+    <a href="about.html" class="mobile-nav__link">私たちについて</a>
+    <a href="recruit.html" class="mobile-nav__link">採用情報</a>
+    <a href="contact.html" class="mobile-nav__link">お問い合わせ</a>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <!-- ページヘッダー -->
+    <div class="page-header">
+      <div class="container">
+        <p class="page-header__subtitle">Contact</p>
+        <h1 class="page-header__title">お問い合わせ</h1>
+      </div>
+    </div>
+
+    <!-- お問い合わせフォーム -->
+    <section class="contact-section" id="contact-form">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__description">
+            ご質問、ご相談は以下フォームよりお送りください。<br>
+            内容確認後、担当からご連絡いたします。お気軽にお問い合わせください。
+          </p>
+        </div>
+        <div class="contact-layout fade-in">
+          <!-- フォーム -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="lastName">
+                  姓 <span class="form-label__required">必須</span>
+                </label>
+                <input type="text" class="form-input" id="lastName" name="lastName" placeholder="古賀" required>
+                <p class="form-error">姓を入力してください</p>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="firstName">
+                  名 <span class="form-label__required">必須</span>
+                </label>
+                <input type="text" class="form-input" id="firstName" name="firstName" placeholder="義明" required>
+                <p class="form-error">名を入力してください</p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="company">会社名</label>
+              <input type="text" class="form-input" id="company" name="company" placeholder="株式会社〇〇">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">
+                メールアドレス <span class="form-label__required">必須</span>
+              </label>
+              <input type="email" class="form-input" id="email" name="email" placeholder="example@company.com" required>
+              <p class="form-error">正しいメールアドレスを入力してください</p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone">電話番号</label>
+              <input type="tel" class="form-input" id="phone" name="phone" placeholder="06-0000-0000">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="category">
+                相談カテゴリ <span class="form-label__required">必須</span>
+              </label>
+              <select class="form-select" id="category" name="category" required>
+                <option value="" disabled selected>カテゴリを選択してください</option>
+                <option value="subsidy">IT導入補助金について</option>
+                <option value="web">Web開発について</option>
+                <option value="consulting">コンサルティングについて</option>
+                <option value="recruit">採用について</option>
+                <option value="other">その他</option>
+              </select>
+              <p class="form-error">カテゴリを選択してください</p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">
+                お問い合わせ内容 <span class="form-label__required">必須</span>
+              </label>
+              <textarea class="form-textarea" id="message" name="message" placeholder="ご質問・ご相談内容をお書きください" required></textarea>
+              <p class="form-error">お問い合わせ内容を入力してください</p>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn--cta" style="width: 100%;">送信する →</button>
+            </div>
+          </form>
+
+          <!-- サイドバー -->
+          <div class="contact-sidebar">
+            <div class="contact-info-card">
+              <h3 class="contact-info-card__title">📞 お電話でのお問い合わせ</h3>
+              <div class="contact-info-card__phone">06-4708-6076</div>
+              <p class="contact-info-card__text">
+                月〜金 10:00-17:00<br>
+                （年末年始・祝日を除く）
+              </p>
+            </div>
+
+            <div class="contact-info-card">
+              <h3 class="contact-info-card__title">📍 所在地</h3>
+              <p class="contact-info-card__text">
+                〒530-0001<br>
+                大阪府大阪市北区梅田1丁目3-1-200<br>
+                大阪駅前第一ビル2階
+              </p>
+            </div>
+
+            <div class="contact-info-card">
+              <h3 class="contact-info-card__title">💡 IT導入補助金のご相談</h3>
+              <p class="contact-info-card__text">
+                「自社が対象か知りたい」「どんなツールが使えるのか」など、IT導入補助金に関するご相談はカテゴリで「IT導入補助金について」を選択してください。
+              </p>
+              <a href="subsidy.html" class="card__link mt-sm">IT導入補助金の詳細はこちら →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__company">
+          <div class="footer__logo">株式会社シーアイエーオー</div>
+          <div class="footer__info">〒530-0001<br>大阪府大阪市北区梅田1丁目3-1-200<br>（大阪駅前第一ビル2階）</div>
+          <div class="footer__phone">📞 06-4708-6076</div>
+          <div class="footer__info">月〜金 10:00-17:00</div>
+        </div>
+        <div>
+          <div class="footer__nav-title">ページ</div>
+          <ul class="footer__nav-list">
+            <li><a href="index.html" class="footer__nav-link">HOME</a></li>
+            <li><a href="about.html" class="footer__nav-link">私たちについて</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__nav-title">サービス</div>
+          <ul class="footer__nav-list">
+            <li><a href="subsidy.html" class="footer__nav-link">IT導入補助金</a></li>
+            <li><a href="recruit.html" class="footer__nav-link">採用情報</a></li>
+            <li><a href="contact.html" class="footer__nav-link">お問い合わせ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 株式会社シーアイエーオー All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fixed-cta-sp">
+    <a href="tel:06-4708-6076" class="btn btn--primary">📞 電話相談</a>
+    <a href="contact.html" class="btn btn--cta">✉️ 無料相談する</a>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

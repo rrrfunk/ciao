@@ -1,0 +1,135 @@
+/* ========================================
+   ABOUT固有スタイル
+   代表メッセージ・強み・会社概要
+   ======================================== */
+
+/* --- 代表メッセージ --- */
+.about-message {
+  padding: var(--space-4xl) 0;
+}
+
+.about-message__inner {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.about-message__photo {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-tertiary);
+  font-size: var(--text-sm);
+}
+
+.about-message__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.about-message__title {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-sm);
+}
+
+.about-message__text {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+}
+
+.about-message__name {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  margin-top: var(--space-sm);
+  text-align: right;
+}
+
+/* --- MVV --- */
+.about-mvv {
+  padding: var(--space-4xl) 0;
+  background: var(--color-bg-primary);
+}
+
+.mvv-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.mvv-block {
+  background: var(--color-white);
+  border-left: 6px solid var(--color-primary);
+  padding: var(--space-xl) var(--space-2xl);
+  box-shadow: var(--shadow-sm);
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+}
+
+.mvv-block__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-bold);
+  font-size: var(--text-base);
+}
+
+.mvv-block__title span {
+  font-family: var(--font-en);
+  font-size: var(--text-2xl);
+  color: var(--color-primary);
+  letter-spacing: 0.05em;
+}
+
+.mvv-block__catch {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--color-text-primary);
+  line-height: 1.4;
+  margin-bottom: var(--space-sm);
+}
+
+.mvv-block__text {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+/* --- 会社概要 --- */
+.about-company {
+  padding: var(--space-4xl) 0;
+}
+
+.about-company .info-table {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* --- レスポンシブ --- */
+@media (max-width: 768px) {
+  .about-message__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .about-message__photo {
+    max-width: 240px;
+    margin: 0 auto;
+  }
+
+  .mvv-block {
+    padding: var(--space-lg);
+  }
+}

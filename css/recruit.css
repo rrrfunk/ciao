@@ -1,0 +1,128 @@
+/* ========================================
+   RECRUIT固有スタイル
+   採用情報ページ
+   ======================================== */
+
+.recruit-message {
+  padding: var(--space-4xl) 0;
+  text-align: center;
+}
+
+.recruit-message__lead {
+  font-size: var(--text-2xl);
+  font-family: var(--font-serif);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-md);
+}
+
+.recruit-message__text {
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: var(--leading-relaxed);
+}
+
+/* --- STEP UP / INCUBATE セクション --- */
+.recruit-feature {
+  padding: var(--space-4xl) 0;
+}
+
+.recruit-feature--alt {
+  background: var(--color-bg-secondary);
+}
+
+.recruit-feature__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.recruit-feature__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.recruit-feature__label {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: var(--font-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-primary-light);
+}
+
+.recruit-feature__title {
+  font-size: var(--text-3xl);
+}
+
+.recruit-feature__text {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+.recruit-feature__visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary-lighter);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  min-height: 280px;
+  font-size: 4rem;
+}
+
+/* --- 福利厚生 --- */
+.recruit-benefits {
+  padding: var(--space-4xl) 0;
+}
+
+.benefit-card {
+  padding: var(--space-lg);
+}
+
+.benefit-card__title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-xs);
+  border-bottom: 2px solid var(--color-primary-lighter);
+}
+
+.benefit-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.benefit-list__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+}
+
+.benefit-list__item::before {
+  content: '•';
+  color: var(--color-primary-light);
+  font-weight: bold;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+/* --- レスポンシブ --- */
+@media (max-width: 768px) {
+  .recruit-feature__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .recruit-feature__visual {
+    min-height: 200px;
+    order: -1;
+  }
+}
